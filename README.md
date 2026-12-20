@@ -97,4 +97,4 @@ Uninstalling removes this plugin itself, but it does **not** re-enable the plugi
 
 ## License
 
-MIT, see [LICENSE](./LICENSE).
+MITNC-1.0, see [LICENSE](./LICENSE).
